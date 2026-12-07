@@ -8,7 +8,7 @@ https://github.com/neoarz/NitroSniper
 
 import { definePluginSettings } from "@api/Settings";
 import { OptionType } from "@utils/types";
-import { Button, showToast, Toasts } from "@webpack/common";
+import { Forms, Button, showToast } from "@webpack/common";
 
 import { sendTestWebhook } from "./webhook";
 
